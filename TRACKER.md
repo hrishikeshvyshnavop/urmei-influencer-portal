@@ -11,12 +11,13 @@ Each task has a permanent ID (`T-01`, `T-02`, …). New tasks take the next free
 | ⬆️ Pushed | On `origin` (`main` or a feature branch) |
 | 🟢 Live | Deployed and checked on the Vercel site |
 
-Last updated: 2026-10-26
+Last updated: 2026-11-19
 
 ## In progress
 
 | ID | Work | Branch | Committed | Pushed | Live | Status |
 | --- | --- | --- | :-: | :-: | :-: | --- |
+| T-60 | Product card rating (client thread `#2012696975`, K-Beauty Project): rating row below the price on every Product card variant in the K-Beauty Work file's component set `3345:28749` (star, rating, review count; `Show rating` toggle, default on, off when a product has no reviews; Campaign Spotlight left out), plus naming and property cleanup, Size Large/Medium/Small, product name in Title Case, grid layout, Small / Out of stock button `Add to Bag`. Log: `change-requests/product-card-rating/REQUIREMENT.md`. Library still to publish; no code | `main` | [x] | [ ] | [ ] | 📝 Committed |
 | T-56 | Add the reusable Figma comments workflow (`workflows/figma-comments/references/reusable-figma-comments.md`, scripts inlined, linked from `workflows/README.md`), the dev-team prototype messages (`docs/prototype-announcement.md`) and the session's chat log (`docs/chat-log-2026-10-22.md`) | `staging` | [x] | [x] | [ ] | Pushed |
 | T-55 | Map the four Figma files (main creator file, K-Beauty e-commerce, K-Beauty components, Work File) and the new-feature sections on page `236:15116` in `docs/figma-files.md`, linked from `CLAUDE.md` | `staging`, `docs/workflows-and-change-requests` | [x] | [x] | [ ] | Pushed |
 | T-54 | Thin, track-less scrollbar on every in-page scroller (set per element in the base layer so `[scrollbar-width:none]` carousels still win) and on Radix select lists, which hid theirs | `staging` | [x] | [x] | [ ] | Pushed |
