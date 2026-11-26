@@ -11,13 +11,14 @@ Each task has a permanent ID (`T-01`, `T-02`, …). New tasks take the next free
 | ⬆️ Pushed | On `origin` (`main` or a feature branch) |
 | 🟢 Live | Deployed and checked on the Vercel site |
 
-Last updated: 2026-11-19
+Last updated: 2026-11-26
 
 ## In progress
 
 | ID | Work | Branch | Committed | Pushed | Live | Status |
 | --- | --- | --- | :-: | :-: | :-: | --- |
-| T-60 | Product card rating (client thread `#2012696975`, K-Beauty Project): rating row below the price on every Product card variant in the K-Beauty Work file's component set `3345:28749` (star, rating, review count; `Show rating` toggle, default on, off when a product has no reviews; Campaign Spotlight left out), plus naming and property cleanup, Size Large/Medium/Small, product name in Title Case, grid layout, Small / Out of stock button `Add to Bag`. Log: `change-requests/product-card-rating/REQUIREMENT.md`. Library still to publish; no code | `main` | [x] | [ ] | [ ] | 📝 Committed |
+| T-61 | PDP with no reviews yet (new launch), raised internally 2026-11-26: `OVERALL Ratings` in the K-Beauty Work file is now a component set `9769:3160` with `State=Default`, `Empty (card)` (shopper empty-state pattern: icon well with a star, "No reviews yet", "Buy this product and be the first one to review it.") and `Empty (no score)` (dash, "Not rated yet", empty bars); PDP copies A `9769:106053` and B `9775:106657` on Hrishi's Workspace with the Reviews carousel hidden; reviews are for buyers only, no 0.0. A recommended, pick pending; title rating "★ 4.2 (52)" still to settle. Log and Refero prompt: `change-requests/pdp-no-reviews/`. No code | `main` | [x] | [x] | [ ] | ⬆️ Pushed |
+| T-60 | Product card rating (client thread `#2012696975`, K-Beauty Project): rating row below the price on every Product card variant in the K-Beauty Work file's component set `3345:28749` (star, rating, review count; `Show rating` toggle, default on, off when a product has no reviews; Campaign Spotlight left out), plus naming and property cleanup, Size Large/Medium/Small, product name in Title Case, grid layout, Small / Out of stock button `Add to Bag`. Log: `change-requests/product-card-rating/REQUIREMENT.md`. Library still to publish; no code | `main` | [x] | [x] | [ ] | ⬆️ Pushed |
 | T-56 | Add the reusable Figma comments workflow (`workflows/figma-comments/references/reusable-figma-comments.md`, scripts inlined, linked from `workflows/README.md`), the dev-team prototype messages (`docs/prototype-announcement.md`) and the session's chat log (`docs/chat-log-2026-10-22.md`) | `staging` | [x] | [x] | [ ] | Pushed |
 | T-55 | Map the four Figma files (main creator file, K-Beauty e-commerce, K-Beauty components, Work File) and the new-feature sections on page `236:15116` in `docs/figma-files.md`, linked from `CLAUDE.md` | `staging`, `docs/workflows-and-change-requests` | [x] | [x] | [ ] | Pushed |
 | T-54 | Thin, track-less scrollbar on every in-page scroller (set per element in the base layer so `[scrollbar-width:none]` carousels still win) and on Radix select lists, which hid theirs | `staging` | [x] | [x] | [ ] | Pushed |
