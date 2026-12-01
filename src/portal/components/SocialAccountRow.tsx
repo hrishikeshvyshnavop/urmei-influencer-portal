@@ -84,8 +84,10 @@ export default function SocialAccountRow({
         </div>
       </div>
 
+      {/* Disconnect is a live action, so it takes the same outline as Connect
+          (T-62). The design's faint `portalMuted` read as disabled. */}
       <Button
-        variant={connected ? "portalMuted" : "portalOutline"}
+        variant="portalOutline"
         onClick={onToggle}
         // Disabled, the design drops the outline for a plain grey fill.
         disabled={disabled && !connected}

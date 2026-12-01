@@ -11,12 +11,13 @@ Each task has a permanent ID (`T-01`, `T-02`, …). New tasks take the next free
 | ⬆️ Pushed | On `origin` (`main` or a feature branch) |
 | 🟢 Live | Deployed and checked on the Vercel site |
 
-Last updated: 2026-11-26
+Last updated: 2026-12-01
 
 ## In progress
 
 | ID | Work | Branch | Committed | Pushed | Live | Status |
 | --- | --- | --- | :-: | :-: | :-: | --- |
+| T-62 | `/profile/review` social accounts: Disconnect takes the same outline as Connect, in the shared `SocialAccountRow`, so Review Details, Manage Account and the apply form all change (it was the faint `portalMuted` and read as disabled). Continue on Review Details stays disabled until at least one account is connected | `main` | [x] | [x] | [ ] | ⬆️ Pushed |
 | T-61 | PDP with no reviews yet (new launch), raised internally 2026-11-26: `OVERALL Ratings` in the K-Beauty Work file is now a component set `9769:3160` with `State=Default`, `Empty (card)` (shopper empty-state pattern: icon well with a star, "No reviews yet", "Buy this product and be the first one to review it.") and `Empty (no score)` (dash, "Not rated yet", empty bars); PDP copies A `9769:106053` and B `9775:106657` on Hrishi's Workspace with the Reviews carousel hidden; reviews are for buyers only, no 0.0. A recommended, pick pending; title rating "★ 4.2 (52)" still to settle. Log and Refero prompt: `change-requests/pdp-no-reviews/`. No code | `main` | [x] | [x] | [ ] | ⬆️ Pushed |
 | T-60 | Product card rating (client thread `#2012696975`, K-Beauty Project): rating row below the price on every Product card variant in the K-Beauty Work file's component set `3345:28749` (star, rating, review count; `Show rating` toggle, default on, off when a product has no reviews; Campaign Spotlight left out), plus naming and property cleanup, Size Large/Medium/Small, product name in Title Case, grid layout, Small / Out of stock button `Add to Bag`. Log: `change-requests/product-card-rating/REQUIREMENT.md`. Library still to publish; no code | `main` | [x] | [x] | [ ] | ⬆️ Pushed |
 | T-56 | Add the reusable Figma comments workflow (`workflows/figma-comments/references/reusable-figma-comments.md`, scripts inlined, linked from `workflows/README.md`), the dev-team prototype messages (`docs/prototype-announcement.md`) and the session's chat log (`docs/chat-log-2026-10-22.md`) | `staging` | [x] | [x] | [ ] | Pushed |

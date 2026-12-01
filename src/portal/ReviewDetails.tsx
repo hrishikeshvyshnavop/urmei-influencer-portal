@@ -85,6 +85,7 @@ export default function ReviewDetails({ onContinue }: { onContinue: () => void }
         }}
         onSubmit={(event) => {
           event.preventDefault();
+          if (connected.length === 0) return;
           onContinue();
         }}
       >
@@ -122,7 +123,13 @@ export default function ReviewDetails({ onContinue }: { onContinue: () => void }
         </div>
 
         <div className="flex w-full max-w-[740px] items-start justify-end">
-          <Button type="submit" variant="portalLg" className="w-[120px]">
+          {/* At least one social account must stay connected (T-62). */}
+          <Button
+            type="submit"
+            variant="portalLg"
+            className="w-[120px]"
+            disabled={connected.length === 0}
+          >
             Continue
           </Button>
         </div>
