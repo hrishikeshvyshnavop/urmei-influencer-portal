@@ -7,10 +7,13 @@ export type BackdropColorTokens = {
   featuredLabel: string
 }
 
+/** Plain, the default (main file `4839:95509`, "06.1 Shopper's View — Two
+ *  Featured Items"): white backdrop, #F7F7F7 profile card, #F2F2F2 featured
+ *  card content and a #222222 FEATURED label. */
 const plain: BackdropColorTokens = {
-  profileCard: '#f8f8f8',
-  featuredCard: '#ffffff',
-  featuredLabel: '#667085',
+  profileCard: '#f7f7f7',
+  featuredCard: '#f2f2f2',
+  featuredLabel: '#222222',
 }
 
 /**
